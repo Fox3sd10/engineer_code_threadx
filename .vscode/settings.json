@@ -23,5 +23,6 @@
         "--compile-commands-dir=build",
         "--query-driver=E:/RM/tool-chains/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe"  // ARM 工具链路径,自己解压的路径，到arm-none-eabi-gcc.exe即可
     ],
+    "cmake.sourceDirectory": "E:/interest/rmm_2027/brown/mas_embedded_threadx/apps",
 }
 

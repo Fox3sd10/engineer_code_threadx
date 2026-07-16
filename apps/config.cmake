@@ -33,3 +33,4 @@ set(_enabled ${MODULES_${BOARD_UPPER}})
 foreach(_m ${_enabled})
     set(MODULE_${_m} 1)
 endforeach()
+
